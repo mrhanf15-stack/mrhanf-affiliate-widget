@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mr. Hanf Affiliate Widget – Proxy Demo</title>
+    <link rel="stylesheet" href="../dist/mrhanf-affiliate-widget.css">
+</head>
+<body>
+<main style="max-width:1120px;margin:0 auto;padding:2rem 1rem;font-family:Arial,Helvetica,sans-serif;">
+    <h1>Einbindung über sicheren Feed-Proxy</h1>
+    <p>In dieser Variante lädt das JavaScript nur den öffentlichen Proxy-Endpunkt. Die private Feed-URL mit API-Key liegt ausschließlich in <code>proxy/config.local.php</code> auf dem Server.</p>
+
+    <div
+        data-mrh-affiliate-widget
+        data-feed-url="../proxy/mrh-feed-proxy.php"
+        data-partner-id="PARTNER-ID-EINTRAGEN"
+        data-limit="6"
+        data-columns="3"
+        data-sort="default"
+        data-show-notice="true">
+    </div>
+
+    <h2>Optional mit öffentlichem Token</h2>
+    <p>Wenn im Proxy <code>MRH_PUBLIC_TOKEN</code> gesetzt wurde, muss die Feed-URL den Token enthalten, zum Beispiel <code>../proxy/mrh-feed-proxy.php?token=TOKEN</code>.</p>
+</main>
+<script src="../dist/mrhanf-affiliate-widget.js" defer></script>
+</body>
+</html>

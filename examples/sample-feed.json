@@ -1,0 +1,73 @@
+{
+  "version": "1.0.0",
+  "system": "Mr. Hanf Affiliate Partner System",
+  "generated_at": "2026-06-13T00:00:00+00:00",
+  "source_format": "sample",
+  "count": 4,
+  "products": [
+    {
+      "id": "demo-1001",
+      "name": "Demo Produkt Classic",
+      "description": "Beispielprodukt für die lokale Widget-Demonstration. Die Daten dienen nur zur technischen Prüfung der Darstellung.",
+      "price": "24.90",
+      "sale_price": "19.90",
+      "currency": "EUR",
+      "brand": "Mr. Hanf Demo",
+      "category": "Seeds",
+      "image_url": "https://dummyimage.com/600x450/f5f7f4/184d2c.png&text=Mr.+Hanf+Demo",
+      "url": "https://www.mr-hanf.de/demo-produkt-classic",
+      "affiliate_url": "https://www.mr-hanf.de/demo-produkt-classic?refID={affiliate_id}",
+      "availability": "in stock",
+      "shipping_time": "Lieferzeit Beispiel",
+      "base_price": ""
+    },
+    {
+      "id": "demo-1002",
+      "name": "Demo Produkt Premium",
+      "description": "Zweites Beispielprodukt mit Hersteller, Kategorie und Preislogik für das universelle Affiliate-Widget.",
+      "price": "39.90",
+      "sale_price": "",
+      "currency": "EUR",
+      "brand": "Mr. Hanf Demo",
+      "category": "Premium",
+      "image_url": "https://dummyimage.com/600x450/f5f7f4/184d2c.png&text=Affiliate+Widget",
+      "url": "https://www.mr-hanf.de/demo-produkt-premium",
+      "affiliate_url": "https://www.mr-hanf.de/demo-produkt-premium?refID={affiliate_id}",
+      "availability": "in stock",
+      "shipping_time": "Lieferzeit Beispiel",
+      "base_price": ""
+    },
+    {
+      "id": "demo-1003",
+      "name": "Demo Produkt Outdoor",
+      "description": "Beispiel für Kategorie- und Suchfilter. In echten Installationen kommen diese Daten aus dem Affiliate-Feed.",
+      "price": "12.50",
+      "sale_price": "9.90",
+      "currency": "EUR",
+      "brand": "Partner Demo",
+      "category": "Outdoor",
+      "image_url": "https://dummyimage.com/600x450/f5f7f4/184d2c.png&text=Produktkarte",
+      "url": "https://www.mr-hanf.de/demo-produkt-outdoor",
+      "affiliate_url": "https://www.mr-hanf.de/demo-produkt-outdoor?refID={affiliate_id}",
+      "availability": "in stock",
+      "shipping_time": "Lieferzeit Beispiel",
+      "base_price": ""
+    },
+    {
+      "id": "demo-1004",
+      "name": "Demo Produkt Zubehör",
+      "description": "Dieses Beispiel zeigt, wie Zubehör oder andere Kategorien im selben Widget gerendert werden können.",
+      "price": "7.90",
+      "sale_price": "",
+      "currency": "EUR",
+      "brand": "Partner Demo",
+      "category": "Zubehör",
+      "image_url": "https://dummyimage.com/600x450/f5f7f4/184d2c.png&text=Zubehoer",
+      "url": "https://www.mr-hanf.de/demo-produkt-zubehoer",
+      "affiliate_url": "https://www.mr-hanf.de/demo-produkt-zubehoer?refID={affiliate_id}",
+      "availability": "in stock",
+      "shipping_time": "Lieferzeit Beispiel",
+      "base_price": ""
+    }
+  ]
+}

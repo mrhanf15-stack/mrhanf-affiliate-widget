@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mr. Hanf Affiliate Widget – Basic Demo</title>
+    <link rel="stylesheet" href="../dist/mrhanf-affiliate-widget.css">
+    <style>
+        body {
+            background: #f7f8f5;
+            color: #1e2c23;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.5;
+            margin: 0;
+        }
+        main {
+            margin: 0 auto;
+            max-width: 1120px;
+            padding: 2rem 1rem 4rem;
+        }
+        .demo-hero {
+            background: #fff;
+            border-radius: 18px;
+            box-shadow: 0 8px 28px rgba(15, 37, 28, 0.08);
+            margin-bottom: 1.5rem;
+            padding: 1.5rem;
+        }
+        code {
+            background: #edf2ed;
+            border-radius: 4px;
+            padding: 0.12rem 0.3rem;
+        }
+    </style>
+</head>
+<body>
+<main>
+    <section class="demo-hero">
+        <h1>Mr. Hanf Affiliate Widget</h1>
+        <p>Diese neutrale Demo lädt lokale Beispieldaten. Für den produktiven Einsatz sollte die Feed-URL über den PHP-Proxy bereitgestellt werden, damit private API-Keys nicht im Browser sichtbar sind.</p>
+        <p>Einbindung: Container mit <code>data-mrh-affiliate-widget</code>, CSS-Datei und JavaScript-Datei einfügen.</p>
+    </section>
+
+    <div
+        data-mrh-affiliate-widget
+        data-feed-url="./sample-feed.json"
+        data-partner-id="DEMO-PARTNER-ID"
+        data-limit="3"
+        data-columns="3"
+        data-button-label="Produkt ansehen"
+        data-show-notice="true">
+    </div>
+</main>
+<script src="../dist/mrhanf-affiliate-widget.js" defer></script>
+</body>
+</html>

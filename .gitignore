@@ -1,0 +1,5 @@
+proxy/config.local.php
+proxy/cache/
+*.zip
+*.sha256
+.DS_Store
